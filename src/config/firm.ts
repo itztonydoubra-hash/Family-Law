@@ -5,14 +5,14 @@
 // ═══════════════════════════════════════════════════════════════════
 
 export const FIRM = {
-  name:       'Harrington & Cole LLP',
-  shortName:  'Harrington & Cole',
+  name:       'Whitmore & Dales LLP',
+  shortName:  'Whitmore & Dales',
   tagline:    'Compassionate Family Law. Decisive Results.',
   founded:    '1998',
 
   // ── Contact ──────────────────────────────────────────────────────
   phone:    '(212) 555-0192',
-  email:    'enquiries@harringtoncole.com',
+  email:    'enquiries@whitmoredalles.com',
   address:  '488 Park Avenue, Suite 1200, New York, NY 10022',
 
   // ── Website page routes ──────────────────────────────────────────
